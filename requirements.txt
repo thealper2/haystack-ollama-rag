@@ -1,0 +1,23 @@
+# RAG System Dependencies
+# Install with: pip install -r requirements.txt
+
+# Haystack framework with all required components
+haystack-ai>=2.0.0
+
+# Core ML/NLP libraries
+datasets>=2.14.0
+
+# Gradio for web interface
+gradio>=4.0.0
+
+# HTTP requests for Ollama model discovery
+requests>=2.28.0
+
+# PyTorch (required by sentence-transformers)
+torch>=2.0.0
+
+# Transformers for reranker (TransformersSimilarityRanker)
+transformers>=4.30.0
+
+# Sentence transformers for embeddings (used by Haystack embedders)
+sentence-transformers>=2.2.0
